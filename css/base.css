@@ -1,0 +1,35 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap');
+
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+:root {
+   --color-primary: hsl(316, 97%, 37%);
+   --color-secondary: #f0b1f4;
+   --color-light: #ffffff;
+   --color-background: #ffc5fa;
+   --color-text: #011eda;
+   --color-border: #000000;
+
+   --shadow: 0 2px 8px rgb(123, 4, 125);
+
+   --radius-md: 1rem;
+   --radius-lg: 1.5rem;
+
+   --transition: all 0.3s ease;
+
+   --font-main: "DynaPuff", system-ui;
+  
+
+}
+
+html {
+   
+   font-size: 15px;
+   scroll-behavior: smooth;
+}
+
